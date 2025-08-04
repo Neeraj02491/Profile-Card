@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body,html{
+     margin: 0;
+     padding: 0;
+     height: 100%;
+}
+.container{
+    background-color: black;
+    justify-content: center;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.box{
+    background-color: #333;
+    padding:   100px ;
+    text-align: center;
+    border: 5px solid gold;
+    border-radius: 30px;
+}
+h2{
+    color: gold;
+    font-size: 300%;
+
+}
+        body{
+            background-color: black;
+            text-align: center;
+        }
+        p{
+            color: turquoise;
+            font-size: 300%;
+            /* width: 200px;  */
+            border-radius: 50px;
+            
+        }
+      
+         button{
+            background-color: red;
+            border-radius: 20px;
+            width: 150px;
+            height: 60px;
+            border: 2px solid gray;
+            font-size: 18px;
+            color: white;
+            cursor: pointer;
+            margin: 10px;
+
+        } 
+
+
+
+    </style>
+</head>
+
+<body>
+   <div class="container">
+    <div class="box">
+        <h2>Count Numbers..!</h2>
+        <p id="number">0</p>
+        <button onclick="minus()">-</button>
+        <button onclick="plus()">+</button>
+    </div>
+   </div>
+    <script>
+        let counter=0;
+        function minus(){
+            document.getElementById("number").innerHTML=--counter;
+        }
+        function plus(){
+            document.getElementById("number").innerHTML=++counter;
+        }
+
+    </script>
+</body>
+</html>

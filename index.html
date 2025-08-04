@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Home page </title>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+
+        .container {
+            background-color: black;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .box {
+            background-color: #333;
+            padding: 60px 30px;
+            text-align: center;
+            border-radius: 20px;
+            border: 5px solid gold;
+            transition: all 0.3s ease;
+
+        }
+
+        #profile {
+            height: 200px;
+            width: 200px;
+            border-radius: 100px;
+            border: 5px solid gold;
+
+        }
+
+        #profile:hover {
+            transform: scale(1.1);
+            transition: all 0.3s ease;
+
+        }
+
+        h2 {
+            color: white;
+            font-size: 300%;
+        }
+
+        button {
+            background-color: aqua;
+            border-radius: 20px;
+            height: 50px;
+            width: 200px;
+            color: black;
+            cursor: pointer;
+            transition: all 0.3s ease;
+
+        }
+
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        #l:hover,
+        #x:hover,
+        #g:hover {
+            transform: scale(1.10);
+
+        }
+
+        #l,
+        #x,
+        #g {
+            height: 70px;
+            border-radius: 100px;
+            border: 4px solid white;
+            margin: 0 10px;
+
+
+        }
+
+        .log img {
+            height: 50px;
+            margin: 10px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            transition: transform 0.3s ease;
+        }
+
+        .log img:hover {
+            transform: scale(1.2);
+        }
+
+        .box:hover {
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            <h2> Neeraj verma </h2>
+            <img src="https://media.licdn.com/dms/image/v2/D4D03AQE7oyYacuzgUg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1705291726398?e=2147483647&v=beta&t=PXIBeEXo7SY-z7NPkbhk7AB26kCzJXwzNgQ4n5CFEWg"
+                alt="" id="profile"><br><br><br>
+            <button> Visit my Portfolio</button>
+            <a href="all.html">
+                <button>Projects</button>
+            </a> <br> <br><br>
+            <div class="log">
+                <a href="https://www.linkedin.com/in/neeraj-verma-725336293" target="_blank">
+                    <img src="Images/image.png" alt="LinkedIn" id="l">
+                </a>
+
+                <a href="https://twitter.com/your-profile" target="_blank">
+                    <img src="Images/twitter.png" alt="X" id="x">
+                </a>
+
+                <a href="https://github.com/Neeraj02491" target="_blank">
+                    <img src="Images/github.png" alt="GitHub" id="g">
+                </a>
+
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

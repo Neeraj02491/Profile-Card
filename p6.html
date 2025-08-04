@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body,html{
+            padding: 0;
+            margin: 0;
+            height: 100%;
+        }
+        .container{
+            height: 100%;
+            display: flex;
+            background-color: black;
+            justify-content: center;
+            align-items: center;
+        }
+        .box1{
+            background-color: #333;
+             padding:  100px ;
+            text-align: center;
+            /* border-radius: 20px; */
+            border: 5px solid gold;
+        }
+        p{
+            color: aliceblue;
+            font-size: 200%;
+        }
+        input{
+            width: 260px;
+            height: 30px;
+            border-radius: 20px; 
+            border: 5px solid aqua; 
+
+        }
+        button{
+            width: 265px;
+            height: 40px;
+            color: black;
+            background-color: aquamarine;
+            border-radius: 20px; 
+            cursor: pointer;
+
+        }
+        button:hover{
+        transform: scale(1.06);
+        background-color: aliceblue;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">
+            <p>Calculator Your EMI! </p>
+            <input type="number" placeholder="Enter principal amount " id="p"><br><br>
+            <input type="number" placeholder="Rate of interest" id="r"><br><br>
+            <input type="number" placeholder="Tenure" id="t"><br><br>
+            <button onclick="Calculate()">Calculate</button>
+
+        </div>
+    </div>
+    <script>
+        function Calculate(){
+            let p=parseInt(document.getElementById("p").value);
+           let r= parseInt(document.getElementById("r").value);
+           let t= parseInt(document.getElementById("t").value);
+           
+           let result=(p*r*(t/12))/100;
+           alert ("Calculated interest is :"+result);
+        }
+    </script>
+</body>
+</html>
